@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Tareas 7 y 8</title>
+  </head>
+  <body>
+    <h1>Formulario</h1>
+
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required />
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="password">Contraseña:</label>
+      <input type="password" id="password" name="password" />
+
+      <label for="nivel">Nivel:</label>
+      <select id="nivel" name="nivel">
+        <option value="junior">Junior</option>
+        <option value="intermedio">Intermedio</option>
+        <option value="avanzado">Avanzado</option>
+      </select>
+
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje"></textarea>
+
+      <label>
+        <input type="checkbox" name="condiciones" />
+        Acepto las condiciones
+      </label>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+    <h1>Parte multimedia</h1>
+    <h2>Audio</h2>
+    <audio controls>
+      <source src="audio/Tarea 8.mp3" type="audio/mpeg" />
+      Your browser does not support the audio element.
+    </audio>
+    <h2>Video</h2>
+    <video controls width="640" height="360">
+      <source
+        src="videos/ScreenRecording_11-13-2026 14-25-38_1.mp4"
+        type="video/mp4"
+      />
+      Your browser does not support the video element.
+    </video>
+  </body>
+</html>
